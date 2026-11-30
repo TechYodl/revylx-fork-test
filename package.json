@@ -1,1 +1,9 @@
-{ "name": "revylx-fork-test", "version": "0.0.0", "private": true, "type": "module" }
+{
+  "name": "revylx-fork-test",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "typescript": "5.6.3"
+  }
+}
