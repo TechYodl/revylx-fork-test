@@ -1,1 +1,3 @@
-export const subsetDigest = "c75bd0987cab7a93caf59fb685a01199b15173f0718ab710b8868cf0cfb7af23";
+export const contracts = {
+  "apps/web/data/contracts/openapi.subset.json": "9c8d909828731a272c542e0b3d26ba9e0f21191b78daf10f53b86cb1b580625f",
+};
