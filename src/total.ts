@@ -8,3 +8,7 @@ export function total(lines: Line[]): number {
   for (const l of lines) sum += l.price * l.qty;
   return sum;
 }
+
+export function average(values: number[]): number {
+  return values.reduce((sum, v) => sum + v, 0) / values.length;
+}
