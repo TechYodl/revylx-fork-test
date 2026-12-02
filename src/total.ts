@@ -8,3 +8,7 @@ export function total(lines: Line[]): number {
   for (const l of lines) sum += l.price * l.qty;
   return sum;
 }
+
+export function discounted(lines: Line[], pct: number): number {
+  return total(lines) * (1 - pct);
+}
